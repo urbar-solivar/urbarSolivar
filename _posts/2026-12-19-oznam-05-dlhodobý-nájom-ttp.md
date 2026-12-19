@@ -1,5 +1,5 @@
 ---
-title: Oznam 05 - Dlhodobý nájom TTP
+title: Oznam 05/2026 - Dlhodobý nájom TTP
 published: true
 date: 2026-12-19T16:56:00.000+01:00
 author: Výbor p.s.
